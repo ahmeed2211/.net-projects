@@ -1,0 +1,53 @@
+﻿@model TP4.Models.MovieVM
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Movie</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="movie.Name" class="control-label"></label>
+                <input asp-for="movie.Name" class="form-control" />
+                <span asp-validation-for="movie.Name" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="photo" class="control-label"></label>
+                <input asp-for="photo" type="file" class="form-control" />
+                <span asp-validation-for="photo" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="movie.AdditionDate" class="control-label"></label>
+                <input asp-for="movie.AdditionDate" class="form-control" />
+                <span asp-validation-for="movie.AdditionDate" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="movie.Stock" class="control-label">Initial Stock</label>
+                <input asp-for="movie.Stock" class="form-control" type="number" min="0" value="0" />
+                <span asp-validation-for="movie.Stock" class="text-danger"></span>
+                <small class="text-muted">Set initial stock quantity</small>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

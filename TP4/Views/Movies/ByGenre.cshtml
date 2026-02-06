@@ -1,0 +1,57 @@
+﻿@model List<TP4.Models.Movie>
+
+@{
+    ViewData["Title"] = "Movies by Genre";
+}
+
+<h1>Movies by Genre: @ViewBag.SelectedGenre</h1>
+
+<!-- Filter form -->
+<form asp-action="ByGenre" method="get" class="mb-4">
+    <div class="form-group">
+        <label for="genre">Select Genre:</label>
+        <select name="genre" class="form-control" onchange="this.form.submit()">
+            <option value="Action" selected="@(ViewBag.SelectedGenre == "Action")">Action</option>
+            <option value="Comedy" selected="@(ViewBag.SelectedGenre == "Comedy")">Comedy</option>
+            <option value="Drama" selected="@(ViewBag.SelectedGenre == "Drama")">Drama</option>
+            <option value="Horror" selected="@(ViewBag.SelectedGenre == "Horror")">Horror</option>
+            <option value="Science Fiction" selected="@(ViewBag.SelectedGenre == "Science Fiction")">Science Fiction</option>
+        </select>
+    </div>
+</form>
+
+<!-- Movies list -->
+@if (Model.Any())
+{
+    <div class="row">
+        @foreach (var movie in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    @if (!string.IsNullOrEmpty(movie.ImageFile))
+                    {
+                        <img src="~/images/@movie.ImageFile" class="card-img-top" alt="@movie.Name">
+                    }
+                    <div class="card-body">
+                        <h5 class="card-title">@movie.Name</h5>
+                        <p class="card-text">
+                            <strong>Added:</strong> @movie.AdditionDate?.ToString("yyyy-MM-dd")<br>
+                            <strong>Genre:</strong> @(movie.Genre?.GenreName ?? "N/A")
+                        </p>
+                        <a asp-action="Details" asp-route-id="@movie.Id" class="btn btn-primary">Details</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <div class="alert alert-info">
+        No movies found for genre: @ViewBag.SelectedGenre
+    </div>
+}
+
+<div>
+    <a asp-action="Index" class="btn btn-secondary">Back to All Movies</a>
+</div>

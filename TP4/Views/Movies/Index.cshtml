@@ -1,0 +1,129 @@
+﻿@model IEnumerable<TP4.Models.Movie>
+
+@{
+    ViewData["Title"] = "Movies";
+    var totalStock = ViewBag.TotalStock ?? 0;
+    var currentSort = ViewBag.SortBy ?? "";
+    string mymesssage = "I'm bored to fucking death because of you you fucking bitch ";
+}
+
+<h1>Movies</h1>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <div class="row">
+            <div class="col-md-4">
+                <h6>Sort By:</h6>
+                <div class="btn-group" role="group">
+                    <a asp-action="Index"
+                       asp-route-sortBy=""
+                       class="btn @(string.IsNullOrEmpty(currentSort) ? "btn-primary" : "btn-outline-primary")">
+                        Default
+                    </a>
+                    <a asp-action="Index"
+                       asp-route-sortBy="date"
+                       class="btn @(currentSort == "date" ? "btn-primary" : "btn-outline-primary")">
+                        Date
+                    </a>
+                    <a asp-action="Index"
+                       asp-route-sortBy="name"
+                       class="btn @(currentSort == "name" ? "btn-primary" : "btn-outline-primary")">
+                        Name
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h6>Filter by Genre:</h6>
+                <form asp-action="Index" method="get" class="d-inline">
+                    <input type="hidden" name="sortBy" value="@currentSort" />
+                    <select name="genre" class="form-select" onchange="this.form.submit()">
+                        <option value="">All Genres</option>
+                        <option value="Action" selected="@(ViewBag.SelectedGenre == "Action")">Action</option>
+                        <option value="Comedy" selected="@(ViewBag.SelectedGenre == "Comedy")">Comedy</option>
+                        <option value="Drama" selected="@(ViewBag.SelectedGenre == "Drama")">Drama</option>
+                        <option value="Horror" selected="@(ViewBag.SelectedGenre == "Horror")">Horror</option>
+                        <option value="Science Fiction" selected="@(ViewBag.SelectedGenre == "Science Fiction")">Science Fiction</option>
+                    </select>
+                </form>
+            </div>
+
+            <div class="col-md-4">
+                <h6>Stock :</h6>
+                <div class="alert alert-info">
+                    <strong>Total Stock:</strong> @totalStock movies
+                </div>
+            </div>
+        </div>
+        @if (!string.IsNullOrEmpty(currentSort) || !string.IsNullOrEmpty(ViewBag.SelectedGenre))
+        {
+            <div class="mt-2">
+                <a asp-action="Index" class="btn btn-sm btn-secondary">
+                    Clear All Filters
+                </a>
+            </div>
+        }
+    </div>
+</div>
+<p>
+    <a asp-action="Create" class="btn btn-success">Create New</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ImageFile)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.AdditionDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Stock)
+            </th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Name)
+                </td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.ImageFile))
+                    {
+                        <img src="~/images/@item.ImageFile" alt="@item.Name" style="width: 50px; height: auto;" />
+                    }
+                    else
+                    {
+                        <span>No Image</span>
+                    }
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.AdditionDate)
+                </td>
+                <td>
+                    <span class="badge @(item.Stock > 0 ? "bg-success" : "bg-danger")">
+                        @Html.DisplayFor(modelItem => item.Stock)
+                    </span>
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-warning">
+        No movies found.
+    </div>
+}

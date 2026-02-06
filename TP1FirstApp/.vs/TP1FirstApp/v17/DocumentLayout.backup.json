@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\views\\movie\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\views\\movie\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|c:\\users\\ahmed\\source\\repos\\tp1firstapp\\tp1firstapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A584A60E-477B-49B0-A767-AABCE780BB12}|TP1FirstApp\\TP1FirstApp.csproj|solutionrelative:tp1firstapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Models\\Customer.cs",
+              "RelativeToolTip": "TP1FirstApp\\Models\\Customer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:17:46.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Models\\Movie.cs",
+              "RelativeToolTip": "TP1FirstApp\\Models\\Movie.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:28:36.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TP1FirstApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T18:21:50.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TP1FirstApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:05:14.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "TP1FirstApp\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:33:39.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TP1FirstApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T13:49:08.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\Movie\\Details.cshtml",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Views\\Movie\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\Movie\\Details.cshtml",
+              "RelativeToolTip": "TP1FirstApp\\Views\\Movie\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T21:28:25.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "TP1FirstApp\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T13:48:54.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Program.cs",
+              "RelativeDocumentMoniker": "TP1FirstApp\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1FirstApp\\TP1FirstApp\\Program.cs",
+              "RelativeToolTip": "TP1FirstApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:17:04.193Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

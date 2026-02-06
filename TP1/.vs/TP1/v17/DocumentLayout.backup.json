@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ahmed\\source\\repos\\TP1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34FC8CC7-E0A1-4019-8F60-11F4A42583C6}|TP1\\TP1.csproj|c:\\users\\ahmed\\source\\repos\\tp1\\tp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34FC8CC7-E0A1-4019-8F60-11F4A42583C6}|TP1\\TP1.csproj|solutionrelative:tp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34FC8CC7-E0A1-4019-8F60-11F4A42583C6}|TP1\\TP1.csproj|c:\\users\\ahmed\\source\\repos\\tp1\\tp1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{34FC8CC7-E0A1-4019-8F60-11F4A42583C6}|TP1\\TP1.csproj|solutionrelative:tp1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34FC8CC7-E0A1-4019-8F60-11F4A42583C6}|TP1\\TP1.csproj|c:\\users\\ahmed\\source\\repos\\tp1\\tp1\\tp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34FC8CC7-E0A1-4019-8F60-11F4A42583C6}|TP1\\TP1.csproj|solutionrelative:tp1\\tp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1\\TP1\\Program.cs",
+              "RelativeDocumentMoniker": "TP1\\Program.cs",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1\\TP1\\Program.cs",
+              "RelativeToolTip": "TP1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:02:54.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1\\TP1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TP1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1\\TP1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TP1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T20:02:45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TP1.csproj",
+              "DocumentMoniker": "C:\\Users\\ahmed\\source\\repos\\TP1\\TP1\\TP1.csproj",
+              "RelativeDocumentMoniker": "TP1\\TP1.csproj",
+              "ToolTip": "C:\\Users\\ahmed\\source\\repos\\TP1\\TP1\\TP1.csproj",
+              "RelativeToolTip": "TP1\\TP1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T20:02:39.287Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

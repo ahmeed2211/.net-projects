@@ -1,0 +1,8 @@
+﻿@model TP5.Models.RegisterViewModel
+
+<form asp-action="Register" method="post">
+    <input asp-for="Email" placeholder="Email" />
+    <input asp-for="Password" type="password" placeholder="Password" />
+    <input asp-for="FullName" placeholder="Full Name" />
+    <button type="submit">Register</button>
+</form>
